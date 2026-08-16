@@ -1,0 +1,112 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eef2f7;
+  color: #172033;
+}
+.container {
+  max-width: 1050px;
+  margin: 30px auto;
+  padding: 20px;
+}
+header {
+  background: #172033;
+  color: white;
+  padding: 28px;
+  border-radius: 18px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+header h1 { margin: 0 0 8px; }
+header p { margin: 0; opacity: .85; }
+.panel, .buttons, .status, .visual, .recorrido {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 5px 18px rgba(0,0,0,.07);
+}
+.panel {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+.field label { display:block; font-weight: bold; margin-bottom: 7px; }
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccd3df;
+  border-radius: 9px;
+  font-size: 15px;
+}
+h2 { margin-top: 0; font-size: 19px; }
+button {
+  border: 0;
+  border-radius: 9px;
+  padding: 11px 15px;
+  margin: 5px;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+  font-weight: bold;
+}
+button:hover { opacity: .88; }
+button.secondary { background: #64748b; }
+.message {
+  padding: 14px;
+  border-radius: 10px;
+  background: #e0f2fe;
+  margin-bottom: 18px;
+  font-weight: bold;
+}
+.status {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+.status div {
+  background: #f5f7fa;
+  border-radius: 10px;
+  padding: 14px;
+  text-align: center;
+}
+.status span { display:block; font-size: 13px; color:#64748b; }
+.status strong { display:block; margin-top:6px; font-size:18px; }
+.list-view {
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0;
+  padding: 20px 5px;
+  overflow-x: auto;
+}
+.node {
+  display: flex;
+  align-items: center;
+}
+.node-box {
+  min-width: 95px;
+  padding: 15px 12px;
+  border: 3px solid #2563eb;
+  border-radius: 12px;
+  text-align: center;
+  background: #eff6ff;
+  font-weight: bold;
+}
+.arrows { padding: 0 10px; font-size: 22px; font-weight: bold; }
+.null { color:#64748b; font-weight:bold; }
+#resultado {
+  background: #f8fafc;
+  border-radius: 10px;
+  padding: 16px;
+  font-weight: bold;
+  min-height: 50px;
+}
+@media (max-width: 700px) {
+  .panel, .status { grid-template-columns: 1fr; }
+  .container { margin: 10px auto; padding: 10px; }
+  button { width: calc(100% - 10px); }
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestión de Lista Doblemente Enlazada</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Lista Doblemente Enlazada</h1>
+      <p>Sistema Web Interactivo de Gestión de Listas Enlazadas</p>
+    </header>
+
+    <section class="panel">
+      <div class="field">
+        <label for="dato">Dato</label>
+        <input id="dato" type="text" placeholder="Ej. 10">
+      </div>
+      <div class="field">
+        <label for="posicion">Posición</label>
+        <input id="posicion" type="number" min="0" placeholder="Ej. 2">
+      </div>
+      <div class="field">
+        <label for="nuevoDato">Nuevo dato</label>
+        <input id="nuevoDato" type="text" placeholder="Para actualizar">
+      </div>
+    </section>
+
+    <section class="buttons">
+      <h2>Inserción</h2>
+      <button onclick="insertarInicio()">Insertar inicio</button>
+      <button onclick="insertarFinal()">Insertar final</button>
+      <button onclick="insertarPosicion()">Insertar en posición</button>
+    </section>
+
+    <section class="buttons">
+      <h2>Eliminación</h2>
+      <button onclick="eliminarPrimero()">Eliminar primero</button>
+      <button onclick="eliminarUltimo()">Eliminar último</button>
+      <button onclick="eliminarDato()">Eliminar elemento</button>
+    </section>
+
+    <section class="buttons">
+      <h2>Consulta y modificación</h2>
+      <button onclick="buscar()">Buscar</button>
+      <button onclick="actualizar()">Actualizar</button>
+      <button onclick="recorrerAdelante()">Recorrer →</button>
+      <button onclick="recorrerAtras()">← Recorrer</button>
+      <button class="secondary" onclick="limpiar()">Limpiar lista</button>
+    </section>
+
+    <div id="mensaje" class="message">Lista vacía. Comienza agregando un dato.</div>
+
+    <section class="status">
+      <div><span>Nodos</span><strong id="cantidad">0</strong></div>
+      <div><span>Cabeza</span><strong id="cabeza">NULL</strong></div>
+      <div><span>Cola</span><strong id="cola">NULL</strong></div>
+      <div><span>Estado</span><strong id="estado">Vacía</strong></div>
+    </section>
+
+    <section class="visual">
+      <h2>Visualización de la estructura</h2>
+      <div id="lista" class="list-view">
+        <span class="null">NULL</span>
+      </div>
+    </section>
+
+    <section class="recorrido">
+      <h2>Resultado del recorrido</h2>
+      <div id="resultado">—</div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
